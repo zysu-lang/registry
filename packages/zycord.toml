@@ -1,0 +1,8 @@
+name = "zycord"
+description = "a framework for Discord bots"
+repository = "https://github.com/zysu-lang/zycord"
+
+[versions."0.1.2"]
+commit = "132bbaa7aa880aeee951e99306b842b019663f97"
+hash = "5dd12bf07e3e5fe5f9cb23aa90fed48a158a9ff28e91f5cd8171dd39cc299caa"
+zysu = "0.5.5"
