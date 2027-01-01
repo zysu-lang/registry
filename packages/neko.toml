@@ -1,0 +1,11 @@
+name = "neko"
+description = "a declarative web framework"
+repository = "https://github.com/zysu-lang/neko"
+
+[versions."0.4.2"]
+commit = "85b23dc27c6dde21c270a0520ab9e72c4f7501a0"
+hash = "7dea7e7402dcfa9acf7587663a3608aed9af60ed6a23176b505844f3d8cab28d"
+zysu = "0.5.5"
+
+[versions."0.4.2".dependencies]
+otel = "0.3.0"
