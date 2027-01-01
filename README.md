@@ -5,7 +5,7 @@ Each package is one file, `packages/NAME.toml`, that points to the repository
 of its author: the code stays there. `zysu search`, `zysu add` and
 `zysu update` read this list.
 
-The list is empty for now. A library can also be used from a git repository or from
+A library can also be used from a git repository or from
 a folder, without being here: see the
 [guide](https://github.com/zysu-lang/zysu/blob/main/GUIDE.md#packages).
 
