@@ -1,0 +1,11 @@
+name = "zypg"
+description = "a driver for PostgreSQL written in zysu"
+repository = "https://github.com/zysu-lang/zypg"
+
+[versions."0.4.1"]
+commit = "bfe3be7e7d0df8eddd98b34374c8203659b6b823"
+hash = "5068a2c3a8c4a3d244aa213dcecdf35c91e388403bbe98b5c3282b9092d7ae5f"
+zysu = "0.5.5"
+
+[versions."0.4.1".dependencies]
+otel = "0.3.1"
