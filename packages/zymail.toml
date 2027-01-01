@@ -1,0 +1,8 @@
+name = "zymail"
+description = "writes e-mail and delivers it by SMTP"
+repository = "https://github.com/zysu-lang/zymail"
+
+[versions."0.1.1"]
+commit = "0de0314d383fd1785526ed09cb677f7da6d5cf17"
+hash = "5c85e56ce0761acee94a2afb65d22bccb4b5ce68832e814f5d080f18cc55e066"
+zysu = "0.5.5"
