@@ -1,0 +1,8 @@
+name = "otel"
+description = "traces and logs for OpenTelemetry"
+repository = "https://github.com/zysu-lang/otel"
+
+[versions."0.3.1"]
+commit = "4e6ac34174e89e9dc046f448326f7c4557342aa9"
+hash = "203fdb871d3352030086a209fde8db4202eeb96f39c1e96dadbc345b3daa3032"
+zysu = "0.5.5"
